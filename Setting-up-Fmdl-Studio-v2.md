@@ -23,15 +23,21 @@ From there, it is recommended to place all of the converted dds files in a singl
 ## Running Fmdl Studio v2
 1. Download the [Unity Engine](https://unity3d.com/). Fmdl Studio v2 requires at least Unity 2017.3.
 
-2. Download Fmdl Studio v2's [source](https://github.com/BobDoleOwndU/FMDL-Studio-v2/archive/master.zip).
+2. Download Fmdl Studio v2's [unitypackage](https://github.com/BobDoleOwndU/FMDL-Studio-v2/releases/latest).
 
-3. Extract the zip file to your desired location.
+3. Create a new 3D project in Unity.
 
-4. In the extracted folder go to FMDL-Studio-v2-master/FMDL-Studio-v2/Assets folder.
+4. In Unity, go to and click Edit > Project Settings > Player in the menu.
 
-5. Run the Fmdl Studio v2.unity file.
+5. On the right side-panel that opens, under *Configuration*, change the *Scripting Runtime Version* to *Experimental (.NET 4.6 Equivalent)*.
 
-6. Done!
+6. When the project opens back up, go to and click *Assets > Import Package > Custom Package...*.
+
+7. In the Window that opens, navigate to and select the Fmdl-Studio-v2.unitypackage you downloaded earlier.
+
+8. Choose to import all of the assets.
+
+9. Done!
 
 ## Setting Up the Texture Folder
 1. Go through the steps in the *Before Starting* part of this page if you haven't already.
