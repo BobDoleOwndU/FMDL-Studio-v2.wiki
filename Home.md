@@ -18,4 +18,4 @@ Check these pages:
 
 [Converting an fmdl to an FBX](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Converting-an-Fmdl-to-an-FBX)
 
-[Exporting an fmdl](#)
+[Exporting an fmdl](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Exporting-an-Fmdl)
