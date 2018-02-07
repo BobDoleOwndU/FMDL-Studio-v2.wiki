@@ -5,6 +5,8 @@ This page will run you through converting a model imported into Unity into an fm
 ### Skeleton Information
 If you want to import a rigged model, it **must** use the same bone structure as preexisting models. It is recommended to rig custom meshes to bones from an fmdl that's been converted to an FBX. If you decide you want to use a custom rig, the bones **must** at least match the ones from the [important bone list](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Important-Bone-List). All bones **must** be parented to an object called *[Root]*. In addition to this, if you plan on adding new bones, their name *must* come alphabetically later than their parent's name. It is highly recommended to follow the bone naming scheme that original fmdls follow.
 
+At maximum, a mesh can be weighted to 32 different bones. This is a limitation caused by the fmdls bone group formatting, and there is no way around it. If you need to weight the mesh to more than 32 bones, you'll have to break the mesh into individual, smaller meshes.
+
 Additional limitations may apply to custom bones. They have not been thoroughly tested.
 
 ### Importing Textures into Unity
@@ -73,3 +75,81 @@ If the model didn't originally have tangents, there's an easy way to fix the Uni
 After either solution, the model should look normal.
 
 ![](https://i.imgur.com/o4afWcY.png)
+
+## Setting up the FoxModel Component
+1. In Unity, go to the Assets/Scripts/Data folder.
+
+2. Drag the *FoxModel* script from there onto the model in the hierarchy.
+
+![](https://i.imgur.com/zivCjou.png)
+
+3. Select the model in the hierarchy. There should now be a FoxModel component on the model in the right side-panel.
+
+![](https://i.imgur.com/dMIOlRj.png)
+
+### Setting up the FoxModel Component
+Each *element* represents one of the model's meshes. You can click on an element to expand it and show its settings.
+
+![](https://i.imgur.com/DrDngjS.png)
+
+1. Choose the name of the mesh group the mesh should be assigned to.
+
+**Important**: If you want this model to be playable, there are special mesh groups you should categorize your meshes under.
+
+**MESH_head**: This mesh will disappear when in first-person and when using the int-scope; allowing you to be able to see properly.
+
+**MESH_body**: This mesh will disappear when in first-person and when using the int-scope; allowing you to be able to see properly.
+
+**MESH_arm**: This mesh will not disappear when in first-person; but it will disappear when using the int-scope.
+
+2. Choose the alpha setting.
+
+**No Alpha**: Textures applied to this mesh will not have their alpha channels read.
+
+**Eyelash**: Textures applied to this mesh will have their alpha channels read. Used specifically for eyelash meshes.
+
+**Parasite**: Almost the same as *No Alpha*; but this seems to be used for meshes that use the parasite disappearing effect. It is used by Quiet and the Skulls.
+
+**Alpha**: Textures applied to this mesh will have their alpha channels read.
+
+3. Choose the Shadow setting.
+
+**Shadow**: This mesh will cast a shadow.
+
+**No Shadow**: This mesh will not cast a shadow.
+
+**Invisible Mesh Visible Shadow**: This mesh will not be visible; but it will cast a shadow.
+
+**Shadow 2**: Appears to be the same as *Shadow*.
+
+4. Repeat for each mesh.
+
+## Applying Bounding Boxes
+**Important**: If you didn't already create an object called *[Root]* in the 3D editor you made your model in, you **must** do so now. Also make sure all of the model's bones are contained by the *[Root]* object.
+
+1. Select the model in the hierarchy.
+
+2. Click the *FMDL Studio > Generate Bounding Boxes* menu option
+
+![](https://i.imgur.com/OphGknH.png)
+
+3. Done! The model should now have bounding boxes.
+
+![](https://i.imgur.com/WKvObO8.png)
+
+## Exporting the Model
+If you've completed all of the previous instructions correctly, you should now be able to export the model as an fmdl.
+
+1. Choose the model in the hierarchy.
+
+2. Click the *FMDL Studio > Export FMDL* menu option.
+
+![](https://i.imgur.com/UQR18fK.png)
+
+3. In the window that opens, choose where you want to save the exported fmdl and hit enter or click the *Save* button.
+
+![](https://i.imgur.com/8IrE4hb.png)
+
+4. Done! Your fmdl should now be exported!
+
+5. If you want to be sure that your model was exported correctly, import it back into Fmdl Studio v2 and make sure there are no errors.
