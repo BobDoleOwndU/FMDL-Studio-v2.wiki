@@ -1,0 +1,53 @@
+# Setting up Fmdl Studio v2
+Setting up Fmdl Studio v2 is a relatively easy process.
+
+## Before Starting
+Before you open Fmdl Studio v2, you may want to set up a folder with the game's textures unpacked and converted to the dds format. Fmdl Studio v2 can use this folder to automatically find and apply textures to imported models.
+
+To do this, you'll need to unpack the texture files from the QAR archives that contain them.
+
+You'll need GzsTool to do this:
+
+[GzsTool for Ground Zeroes](https://github.com/Atvaark/GzsTool/releases/tag/v0.2)
+
+[GzsTool for The Phantom Pain](https://github.com/BobDoleOwndU/GzsTool/releases/latest)
+
+Once you've get the texture archives unpacked, you can convert the textures from ftex to dds with [FtexTool](https://github.com/Atvaark/FtexTool/releases/tag/v0.4.0).
+
+From there, it is recommended to place all of the converted dds files in a single folder.
+
+**Important**: It is important to retain the original folder structure for the textures. For example, all of Snake's textures should be in the \<Texture Folder\>/Assets/tpp/chara/sna/Pictures folder.
+
+**Note**: Some textures only keep the 2.ftexs and 3.ftexs files in the texture archives. To get the ftex and 1.ftexs files, you'll have to extract them from the model's pftxs archive with GzsTool.
+
+## Running Fmdl Studio v2
+1. Download the [Unity Engine](https://unity3d.com/). Fmdl Studio v2 requires at least Unity 2017.3.
+
+2. Download Fmdl Studio v2's [source](https://github.com/BobDoleOwndU/FMDL-Studio-v2/archive/master.zip).
+
+3. Extract the zip file to your desired location.
+
+4. In the extracted folder go to FMDL-Studio-v2-master/FMDL-Studio-v2/Assets folder.
+
+5. Run the Fmdl Studio v2.unity file.
+
+6. Done!
+
+## Setting Up the Texture Folder
+1. Go through the steps in the *Before Starting* part of this page if you haven't already.
+
+2. Go to the FMDL Studio menu option.
+
+![](https://i.imgur.com/D2rxP93.png)
+
+3. Click the *FMDL Studio > Set Texture Folder* menu option.
+
+![](https://i.imgur.com/rCacZzQ.png)
+
+4. In the window that opens, choose the folder that contains all of the dds textures and click the *Select Folder* button.
+
+![](https://i.imgur.com/zDhMC7g.png)
+
+**Important**: Be sure to select the folder that contains the *Assets* folder and **not** the *Assets* folder itself. Textures will not be automatically imported if the *Assets* folder is selected!
+
+5. Done!
