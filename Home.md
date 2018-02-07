@@ -9,10 +9,10 @@ It is confirmed to work with Metal Gear Solid V: Ground Zeroes and Metal Gear So
 ## How do I use it?
 Check these pages:
 
-[Setting up Fmdl Studio v2](#)
+[Setting up Fmdl Studio v2](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Setting-up-Fmdl-Studio-v2)
 
-[Importing an fmdl](#)
+[Importing an fmdl](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Importing-an-Fmdl)
 
-[Converting an fmdl to an FBX](#)
+[Converting an fmdl to an FBX](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Converting-an-Fmdl-to-an-FBX)
 
 [Exporting an fmdl](#)
