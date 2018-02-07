@@ -42,3 +42,34 @@ In the 3D editor you're using for the model, the top of the model should be poin
 5. On the right side-panel, the shader applied to the mesh's material will have changed to the appropriate shader for the material you selected. You can expand the material component and scroll down to see the available texture types. Drag your textures into the appropriate slots.
 
 ![](https://i.imgur.com/I6hW7jI.png)
+
+6. If any other meshes use the same set of textures, you can drag the material from the right side-panel onto the meshes in the scene, or onto the meshes in the hierarchy, to apply the same material to them.
+
+7. Repeat for each mesh.
+
+## Fixing the Tangents
+If the the model has strange shadows appearing on it after applying the normal maps, Unity has probably auto-generated the tangents incorrectly. There are two ways to solve this.
+
+![](https://i.imgur.com/yTg2Anr.png)
+
+### Method 1
+If the model had tangents and binormals properly set up in the 3D editor,  you can get the model to load the original tangents.
+
+1. Select the model file in Unity.
+
+2. On the right side-panel, change the *Tangents* setting to *Import* and click the *Apply* button. This should cause the model to load its original tangents.
+
+![](https://i.imgur.com/ANyjzr0.png)
+
+### Method 2
+If the model didn't originally have tangents, there's an easy way to fix the Unity-generated tangents.
+
+1. Select the model in the hierarchy.
+
+2. Click the *FMDL Studio > Fix Tangents* option. The tangents should be automatically corrected.
+
+![](https://i.imgur.com/pZRpQ7m.png)
+
+After either solution, the model should look normal.
+
+![](https://i.imgur.com/o4afWcY.png)
