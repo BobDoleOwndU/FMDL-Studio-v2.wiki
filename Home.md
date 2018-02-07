@@ -1,4 +1,7 @@
 # Welcome to the FMDL Studio v2 wiki!
+This wiki contains information on setting up and using Fmdl Studio v2.
+
+**Note**: Fmdl Studio v2 is currently in a beta state, and functionality may be subject to change.
 
 ## What is Fmdl Studio v2?
 Fmdl Studio v2 is a Unity based fmdl (Fox Engine Model) importer and exporter. It allows you to create custom models in the fmdl format.
