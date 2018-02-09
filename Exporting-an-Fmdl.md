@@ -5,7 +5,7 @@ This page will run you through converting a model imported into Unity into an fm
 ### Skeleton Information
 If you want to import a rigged model, it **must** use the same bone structure as preexisting models. It is recommended to rig custom meshes to bones from an fmdl that's been converted to an FBX. If you decide you want to use a custom rig, the bones **must** at least match the ones from the [important bone list](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Important-Bone-List). All bones **must** be parented to an object called *[Root]*. In addition to this, if you plan on adding new bones, their name *must* come alphabetically later than their parent's name. It is highly recommended to follow the bone naming scheme that original fmdls follow.
 
-At maximum, a mesh can be weighted to 32 different bones. This is a limitation caused by the fmdls bone group formatting, and there is no way around it. If you need to weight the mesh to more than 32 bones, you'll have to break the mesh into individual, smaller meshes.
+At maximum, a mesh can be weighted to 32 different bones. This is a limitation caused by the fmdl's bone group formatting, and there is no way around it. If you need to weight the mesh to more than 32 bones, you'll have to break the mesh into individual, smaller meshes.
 
 Additional limitations may apply to custom bones. They have not been thoroughly tested.
 
@@ -29,7 +29,7 @@ In the 3D editor you're using for the model, the top of the model should be poin
 ## Setting up Materials
 1. Click the model's first mesh in the Unity hierarchy.
 
-2. Go to the FMDL Studio > Edit Materials menu option.
+2. Go to the *FMDL Studio > Edit Materials* menu option.
 
 ![](https://i.imgur.com/b7OEYsE.png)
 
@@ -125,7 +125,7 @@ Each *element* represents one of the model's meshes. You can click on an element
 4. Repeat for each mesh.
 
 ## Applying Bounding Boxes
-**Important**: If you didn't already create an object called *[Root]* in the 3D editor you made your model in, you **must** do so now. Also make sure all of the model's bones are contained by the *[Root]* object.
+**Important**: If you didn't already create an object called *[Root]* in the 3D editor you made your model in, you **must** create it in Unity now. Also make sure all of the model's bones are contained by the *[Root]* object.
 
 1. Select the model in the hierarchy.
 
