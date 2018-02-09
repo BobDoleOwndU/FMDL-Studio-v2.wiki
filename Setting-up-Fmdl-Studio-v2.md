@@ -12,7 +12,7 @@ You'll need GzsTool to do this:
 
 [GzsTool for The Phantom Pain](https://github.com/BobDoleOwndU/GzsTool/releases/latest)
 
-Once you've get the texture archives unpacked, you can convert the textures from ftex to dds with [FtexTool](https://github.com/Atvaark/FtexTool/releases/tag/v0.4.0).
+Once you've got the texture archives unpacked, you can convert the textures from ftex to dds with [FtexTool](https://github.com/Atvaark/FtexTool/releases/tag/v0.4.0).
 
 From there, it is recommended to place all of the converted dds files in a single folder.
 
@@ -27,7 +27,7 @@ From there, it is recommended to place all of the converted dds files in a singl
 
 3. Create a new 3D project in Unity.
 
-4. In Unity, go to and click Edit > Project Settings > Player in the menu.
+4. In Unity, go to and click *Edit > Project Settings > Player* in the menu.
 
 5. On the right side-panel that opens, under *Configuration*, change the *Scripting Runtime Version* to *Experimental (.NET 4.6 Equivalent)*.
 
@@ -42,7 +42,7 @@ From there, it is recommended to place all of the converted dds files in a singl
 ## Setting Up the Texture Folder
 1. Go through the steps in the *Before Starting* part of this page if you haven't already.
 
-2. Go to the FMDL Studio menu option.
+2. Go to the *FMDL Studio* menu option.
 
 ![](https://i.imgur.com/D2rxP93.png)
 
