@@ -19,7 +19,7 @@ After you've imported an fmdl, you may want to convert it to an FBX so you can e
 
 ![](https://i.imgur.com/xjBgg0v.png)
 
-**Note**: If you want normal maps to display correctly in an external 3D editor, you must convert the Fox Engine normal maps to the standard normal map by doing the following:
+**Note**: If you want normal maps to display correctly in an external 3D editor, you must convert the Fox Engine normal maps to the standard normal map format by doing the following:
 
 1. Copy the texture's alpha channel to the red channel.
 
