@@ -13,9 +13,9 @@ After you've imported an fmdl, you may want to convert it to an FBX so you can e
 
 ![](https://i.imgur.com/8lC2Xdz.png)
 
-4. Wait for Fmdl Studio v2 to finish converting the model to an FBX. This process is quite slow and can take several minutes to complete depending on the model.
+4. Wait for Fmdl Studio v2 to finish converting the model to an FBX.
 
-5. Done! You'll know Fmdl Studio v2 has finished when it displays a message saying *Done!* in the console.
+5. Done! Fmdl Studio v2 will display a message saying *Done!* in the console when the conversion has finished.
 
 ![](https://i.imgur.com/xjBgg0v.png)
 
