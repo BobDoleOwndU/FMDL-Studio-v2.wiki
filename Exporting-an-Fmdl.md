@@ -3,7 +3,7 @@ This page will run you through converting a model imported into Unity into an fm
 
 ## Before Beginning
 ### Skeleton Information
-If you want to import a rigged model, it **must** use the same bone structure as preexisting models. It is recommended to rig custom meshes to bones from an fmdl that's been converted to an FBX. If you decide you want to use a custom rig, the bones **must** at least match the ones from the [important bone list](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Important-Bone-List). All bones **must** be parented to an object called *[Root]*. In addition to this, if you plan on adding new bones, their name *must* come alphabetically later than their parent's name. It is highly recommended to follow the bone naming scheme that original fmdls follow.
+If you want to import a rigged model, it **must** use the same bone structure as preexisting models. It is recommended to rig custom meshes to bones from an fmdl that's been converted to an FBX. If you decide you want to use a custom rig, the bones **must** at least match the ones from the [important bone list](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Important-Bone-List). All bones **must** be parented to an object called *[Root]*. In addition to this, if you plan on adding new bones, their name **must** come alphabetically later than their parent's name. It is highly recommended to follow the bone naming scheme that original fmdls follow.
 
 At maximum, a mesh can be weighted to 32 different bones. This is a limitation caused by the fmdl's bone group formatting, and there is no way around it. If you need to weight the mesh to more than 32 bones, you'll have to break the mesh into individual, smaller meshes.
 
