@@ -108,7 +108,7 @@ Each *element* represents one of the model's meshes. You can click on an element
 
 **No Alpha**: Textures applied to this mesh will not have their alpha channels read.
 
-**Glass, Glass2, Glass3**: Used for various types of glass meshes. Makes alpha parts of meshes partially transparent.
+**Glass, Glass2, Glass3**: Used for various types of glass meshes. Makes alpha parts of textures partially transparent.
 
 **Eyelash**: Textures applied to this mesh will have their alpha channels read. Used specifically for eyelash meshes.
 
