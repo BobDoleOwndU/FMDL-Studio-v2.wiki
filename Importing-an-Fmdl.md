@@ -8,7 +8,7 @@ Importing an fmdl into Fmdl Studio v2 is very simple.
 
 2. Click the *FMDL Studio > Import FMDL* option
 
-![](https://i.imgur.com/CQh3yP1.png)
+![](https://i.imgur.com/vKamTyI.png)
 
 3. In the window that opens, navigate to the location of the desired fmdl, and either double-click it or highlight it and click the *open* button.
 
