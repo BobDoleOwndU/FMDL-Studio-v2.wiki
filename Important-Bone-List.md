@@ -1,4 +1,3 @@
-# Important Bone List
 This page contains a list of bones that are believed to be necessary for a model to work as a base model without crashing the game.
 
 ## Root Bones:
