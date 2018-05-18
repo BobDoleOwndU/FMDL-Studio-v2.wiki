@@ -48,7 +48,7 @@ From there, it is recommended to place all of the converted dds files in a singl
 
 3. Click the *FMDL Studio > Set Texture Folder* menu option.
 
-![](https://i.imgur.com/rCacZzQ.png)
+![](https://i.https://imgur.com/94kFKK5.png)
 
 4. In the window that opens, choose the folder that contains all of the dds textures and click the *Select Folder* button.
 
