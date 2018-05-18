@@ -1,4 +1,3 @@
-# Setting up Fmdl Studio v2
 Setting up Fmdl Studio v2 is a relatively easy process.
 
 ## Before Starting
