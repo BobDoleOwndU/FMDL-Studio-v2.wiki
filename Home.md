@@ -7,7 +7,7 @@ This wiki contains information on setting up and using Fmdl Studio v2.
 Fmdl Studio v2 is a Unity based fmdl (Fox Engine Model) importer and exporter. It allows you to create custom models in the fmdl format.
 
 ## What games does it work for?
-It is confirmed to work with Metal Gear Solid V: Ground Zeroes and Metal Gear Solid V: The Phantom Pain. It has not been officially tested with any other Fox Engine games.
+It is confirmed to work with Metal Gear Solid V: Ground Zeroes, Metal Gear Solid V: The Phantom Pain and Metal Gear Survive. It has not been officially tested with any other Fox Engine games.
 
 ## How do I use it?
 Check these pages:
