@@ -7,7 +7,7 @@ After you've imported an fmdl, you may want to convert it to an FBX so you can e
 
 2. Click the *FMDL Studio > Convert to FBX* menu option.
 
-![](https://i.imgur.com/ZR3oCZx.png)
+![](https://i.imgur.com/xJ1Yfoi.png)
 
 3. In the window that opens, choose where you want to export the FBX and what you want the FBX to be named. Hit enter or click the *Save* button.
 
