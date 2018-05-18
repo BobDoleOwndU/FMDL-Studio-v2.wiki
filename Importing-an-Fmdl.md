@@ -1,5 +1,3 @@
-# Importing an Fmdl
-
 Importing an fmdl into Fmdl Studio v2 is very simple.
 
 1. Open the FMDL Studio menu option.
