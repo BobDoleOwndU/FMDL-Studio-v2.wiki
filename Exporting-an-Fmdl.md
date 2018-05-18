@@ -16,8 +16,10 @@ Textures must be located at the same path in Unity as they will appear in game. 
 
 **Note**: The path's capitalization matters! Because the Fox Engine hashes path names, */Assets/tpp/chara/qui/Pictures* is **not** the same as */assets/tpp/chara/qui/Pictures*! The *A* in *Assets* should be capitalized, as well as the *P* in *Pictures*!
 
+**Note 2**: Textures with hashed names should be moved somewhere inside the */Assets/tpp/* folder. In the image above, all of the model's hashed textures have been moved inside the */Assets/tpp/chara/qui/Scenes/* folder. This is due to Fmdl Studio v2 exporting models in the Ground Zeroes format, which writes path names as plain-text.
+
 ### Setting up Your Model
-In the 3D editor you're using for the model, the top of the model should be pointing towards the Y-axis. The model should be left-facing. This is due to Unity using a left-handed coordinate system. You cannot change these values through scales. You must reset the Xforms of the model to actually change the values.
+In the 3D editor you're using for the model, the top of the model should be pointing towards the Y-axis. The model should be front-facing. You cannot change these values through scales. You must reset the Xforms of the model to actually change the values.
 
 ## Getting the Model into Unity
 1. Import the model you want to convert to an fmdl into Unity.
