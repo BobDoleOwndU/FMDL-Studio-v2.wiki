@@ -29,27 +29,15 @@ In the 3D editor you're using for the model, the top of the model should be poin
 3. Import all of the model's textures into Unity.
 
 ## Setting up Materials
-1. Click the model's first mesh in the Unity hierarchy.
+1. Follow the steps on the [using the material preset editor page](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Using-the-Material-Preset-Editor) for creating and applying material presets to a mesh.
 
-2. Go to the *FMDL Studio > Edit Materials* menu option.
-
-![](https://i.imgur.com/b7OEYsE.png)
-
-3. In the window that opens, choose the material from the dropdown that you want to apply to the mesh.
-
-![](https://i.imgur.com/bYz7OGD.png)
-
-4. Click the *Apply Selected Material to Mesh* Button.
-
-![](https://i.imgur.com/bTtzYP7.png)
-
-5. On the right side-panel, the shader applied to the mesh's material will have changed to the appropriate shader for the material you selected. You can expand the material component and scroll down to see the available texture types. Drag your textures into the appropriate slots.
+2. On the right side-panel, the shader applied to the mesh's material will have changed to the appropriate shader for the material you selected. You can expand the material component and scroll down to see the available texture types. Drag your textures into the appropriate slots.
 
 ![](https://i.imgur.com/I6hW7jI.png)
 
-6. If any other meshes use the same set of textures, you can drag the material from the right side-panel onto the meshes in the scene, or onto the meshes in the hierarchy, to apply the same material to them.
+3. If any other meshes use the same set of textures, you can drag the material from the right side-panel onto the meshes in the scene, or onto the meshes in the hierarchy, to apply the same material to them.
 
-7. Repeat for each mesh.
+4. Repeat for each mesh.
 
 ## Fixing the Tangents
 If the the model has strange shadows appearing on it after applying the normal maps, Unity has probably auto-generated the tangents incorrectly. There are two ways to solve this.
@@ -72,7 +60,7 @@ If the model didn't originally have tangents, there's an easy way to fix the Uni
 
 2. Click the *FMDL Studio > Fix Tangents* option. The tangents should be automatically corrected.
 
-![](https://i.imgur.com/pZRpQ7m.png)
+![](https://i.imgur.com/AUQojgS.png)
 
 After either solution, the model should look normal.
 
