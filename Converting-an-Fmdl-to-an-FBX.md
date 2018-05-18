@@ -1,4 +1,3 @@
-# Converting an Fmdl to an FBX
 After you've imported an fmdl, you may want to convert it to an FBX so you can edit the model in external 3D editing software.
 
 1. Select the highest level game object of the model you want to convert in Unity's hierarchy.
