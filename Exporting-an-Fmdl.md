@@ -66,11 +66,11 @@ After either solution, the model should look normal.
 ![](https://i.imgur.com/o4afWcY.png)
 
 ## Setting up the FoxModel Component
-1. In Unity, go to the Assets/Scripts/Data folder.
+1. Select the model in hierarchy.
 
-2. Drag the *FoxModel* script from there onto the model in the hierarchy.
+2. Click the *Add Component* button on the right side-panel. Choose the *Fmdl Studio > Fox Model* component.
 
-![](https://i.imgur.com/zivCjou.png)
+![](https://i.imgur.com/r1DGk6B.png)
 
 3. Select the model in the hierarchy. There should now be a FoxModel component on the model in the right side-panel.
 
