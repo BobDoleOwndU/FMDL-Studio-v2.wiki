@@ -28,4 +28,4 @@ After you've imported an fmdl, you may want to convert it to an FBX so you can e
 
 4. Paint the alpha channel completely white.
 
-**Note 2**: Currently only the diffuse and normal maps are automcatically applied to exported FBXes.
+**Note 2**: Currently only the diffuse and normal maps are automatically applied to exported FBXes.
