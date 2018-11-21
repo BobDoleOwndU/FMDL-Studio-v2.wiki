@@ -76,6 +76,8 @@ After either solution, the model should look normal.
 
 ![](https://i.imgur.com/OsDrkdF.png)
 
+**Note: There is a bug in Unity where components loaded from dlls sometimes won't show up in the add component menu. To solve this, move FMSv2Portable.dll out of the Assets/Plugins folder and then back in. This is a bug on Unity's side; there is nothing that can be done about it on the Fmdl Studio v2 side.**
+
 ### Mesh Groups
 Each *element* represents one of the model's mesh groups. You can click on an element to expand it and show its settings.
 
