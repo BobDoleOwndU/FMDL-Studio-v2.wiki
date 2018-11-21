@@ -26,6 +26,8 @@ From there, it is recommended to place all of the converted dds files in a singl
 
 3. Create a new 3D project in Unity.
 
+**Note: If you are running Unity 2018.2 or later, you can skip steps 4 and 5.**
+
 4. In Unity, go to and click *Edit > Project Settings > Player* in the menu.
 
 5. On the right side-panel that opens, under *Configuration*, change the *Scripting Runtime Version* to *Experimental (.NET 4.6 Equivalent)*.
