@@ -58,3 +58,20 @@ From there, it is recommended to place all of the converted dds files in a singl
 **Important**: Be sure to select the folder that contains the *Assets* folder and **not** the *Assets* folder itself. Textures will not be automatically imported if the *Assets* folder is selected!
 
 5. Done!
+
+## Linking the Autodesk FBX Converter (Recommended for Blender users)
+Currently, Blender does not import the normals of COLLADA model files. By linking Autodesk's FBX Converter, Fmdl Studio v2 can automatically convert its exported COLLADA files to binary FBX using the converter. Binary FBX files will have their normals imported by Blender.
+
+1. Go to the *Fmdl Studio* menu option.
+
+![](https://i.imgur.com/D2rxP93.png)
+
+2. Click the *Fmdl Studio > Set FBX Converter Path* menu option.
+
+![](https://i.imgur.com/q6H1Fet.png)
+
+3. In the window that opens, go to and select \<Converter Installation Location\>\Autodesk\FBX\FBX Converter\2013.3\bin\FbxConverter.exe
+
+![](https://i.imgur.com/0hg7NmB.png)
+
+4. Done! Now after a COLLADA file has been exported, it will automatically be converted to a binary FBX file using the converter.
