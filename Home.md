@@ -16,6 +16,6 @@ Check these pages:
 
 [Importing an fmdl](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Importing-an-Fmdl)
 
-[Converting an fmdl to FBX or COLLADA](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Converting-an-Fmdl-to-COLLADA)
+[Converting an fmdl COLLADA](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Converting-an-Fmdl-to-COLLADA)
 
 [Exporting an fmdl](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Exporting-an-Fmdl)
