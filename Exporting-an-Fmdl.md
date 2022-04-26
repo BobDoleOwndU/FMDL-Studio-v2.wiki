@@ -68,7 +68,7 @@ Each *element* represents one of the model's mesh groups. You can click on an el
 
 **MESH_arm**: This mesh will not disappear when in first-person; but it will disappear when using the int-scope.
 
-### Fox Mesh
+### FoxMesh
 Each mesh will automatically have this component added to it when you add the FoxModel component to the main model object.
 
 ![](https://i.imgur.com/Hf2tPSW.png)
@@ -166,6 +166,29 @@ There is also an option to clear bounding boxes if you run into any issues with 
 
 ## Exporting the Model
 If you've completed all of the previous instructions correctly, you should now be able to export the model as an fmdl.
+
+### Choosing an Fmdl Version
+Fmdl Studio v2 can export to both known fmdl version. There are a few differences between fmdl versions that should be taken into account before choosing which version to export to.
+
+**2.03**:
+* Supported by all tested FOX Engine games.
+* Strings are stored as plaintext.
+* Does **NOT** support hashed strings. This means that any hashed information including bone names, texture names, material names, mesh group names, etc... will be lost on export.
+* Slightly larger file size.
+
+**2.04**:
+* Only supported by The Phantom Pain and Survive.
+* Strings are stored as hashes. This means that original names are lost on export and need to be added into a dictionary in order to be recovered.
+* Supports hashed strings. This means that strings do not need to be unhashed to be used.
+* Slightly smaller file size.
+
+A general recommendation is, if you're exporting to TPP or Survive, use version 2.04. Otherwise, use 2.03.
+
+You can select which version to export to through the *FMDL Studio > Fmdl Version* menu option.
+
+![](https://i.imgur.com/E85j3Rz.png)
+
+### Exporting
 
 1. Choose the model in the hierarchy.
 
