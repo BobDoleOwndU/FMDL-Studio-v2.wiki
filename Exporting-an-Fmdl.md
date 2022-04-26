@@ -28,6 +28,8 @@ In the 3D editor you're using for the model, the top of the model should be poin
 3. Import all of the model's textures into Unity.
 
 ## Setting up Materials
+**Note: Materials and the FoxModel and FoxMesh components can be set up via the Fmdl Studio > Copy Mesh Settings menu option. See the Copy Mesh Settings Tool page for details.**
+
 1. Follow the steps on the [using the material preset editor page](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Using-the-Material-Preset-Editor) for creating and applying material presets to a mesh.
 
 2. On the right side-panel, the shader applied to the mesh's material will have changed to the appropriate shader for the material you selected. You can expand the material component and scroll down to see the available texture types. Drag your textures into the appropriate slots.
@@ -38,10 +40,63 @@ In the 3D editor you're using for the model, the top of the model should be poin
 
 4. Repeat for each mesh.
 
+## Setting up the FoxModel Component
+1. Select the model in hierarchy.
+
+2. Click the *Add Component* button on the right side-panel. Choose the *Fmdl Studio > Fox Model* component.
+
+![](https://i.imgur.com/r1DGk6B.png)
+
+3. Select the model in the hierarchy. There should now be a FoxModel component on the model in the right side-panel. A FoxMesh component will also have been added to every mesh contained in the model.
+
+![](https://i.imgur.com/ygx2tLv.png)
+
+**Note: There is a bug in Unity where components loaded from dlls sometimes won't show up in the add component menu. To solve this, move FMSv2Portable.dll out of the Assets/Plugins folder and then back in. This is a bug on Unity's side; there is nothing that can be done about it on the Fmdl Studio v2 side.**
+
+### Mesh Groups
+Each *element* represents one of the model's mesh groups. You can click on an element to expand it and show its settings.
+
+* **Name**: An identifier for the mesh group. Some of these names have special properties. See below for details.
+* **Parent**: The parent of this mesh group. If something affects the parent mesh group (i.e. hides it), it will also affect this mesh group.
+* **Is Visible**: Sets whether the meshes in this group will be visible by default or not.
+
+**Important**: If you want this model to be playable, there are special mesh groups you should categorize your meshes under.
+
+**MESH_head**: This mesh will disappear when in first-person and when using the int-scope; allowing you to be able to see properly.
+
+**MESH_body**: This mesh will disappear when using the int-scope; allowing you to be able to see properly.
+
+**MESH_arm**: This mesh will not disappear when in first-person; but it will disappear when using the int-scope.
+
+### Fox Mesh
+Each mesh will automatically have this component added to it when you add the FoxModel component to the main model object.
+
+![](https://i.imgur.com/Hf2tPSW.png)
+
+* **Mesh Group**: The mesh group that the mesh belongs to. See the *important* notice above for details on how meshes should be assigned.
+
+* **Alpha**: The texture alpha properties that will be applied to this mesh.
+* * **No Alpha**: Textures applied to this mesh will not have their alpha channels read.
+* * **Glass, Glass2, Glass3**: Used for various types of glass meshes. Makes alpha parts of textures partially transparent.
+* * **Eyelash**: Textures applied to this mesh will have their alpha channels read. Used specifically for eyelash meshes.
+* * **Parasite**: Almost the same as *No Alpha*; but this seems to be used for meshes that use the parasite disappearing effect. It is used by Quiet and the Skulls.
+* * **Alpha**: Textures applied to this mesh will have their alpha channels read.
+
+* Choose the Shadow setting.
+* * **Shadow**: This mesh will cast a shadow.
+* * **No Shadow**: This mesh will not cast a shadow.
+* * **Invisible Mesh Visible Shadow**: This mesh will not be visible; but it will cast a shadow.
+* * **Tinted Glass**: Used for tinted glass meshes. I.e. sunglasses.
+* * **Glass**: Used for glass meshes.
+* * **Shadow 2**: Appears to be the same as *Shadow*.
+* * **No Shadow 2**: Appears to be the same as *No Shadow*.
+
 ## Fixing the Tangents
 If the the model has strange shadows appearing on it after applying the normal maps, Unity has probably auto-generated the tangents incorrectly. There are two ways to solve this.
 
-![](https://i.imgur.com/yTg2Anr.png)
+**Note: You may have to adjust the lighting in the scene in Unity to be able to see how the tangents are behaving. You'll want to position the light in front of the model and angle it towards the model.**
+
+![](https://i.imgur.com/HYXvvKD.png)
 
 ### Method 1
 If the model had tangents and binormals properly set up in the 3D editor,  you can get the model to load the original tangents.
@@ -63,91 +118,51 @@ If the model didn't originally have tangents, there's an easy way to fix the Uni
 
 After either solution, the model should look normal.
 
-![](https://i.imgur.com/o4afWcY.png)
-
-## Setting up the FoxModel Component
-1. Select the model in hierarchy.
-
-2. Click the *Add Component* button on the right side-panel. Choose the *Fmdl Studio > Fox Model* component.
-
-![](https://i.imgur.com/r1DGk6B.png)
-
-3. Select the model in the hierarchy. There should now be a FoxModel component on the model in the right side-panel.
-
-![](https://i.imgur.com/OsDrkdF.png)
-
-**Note: There is a bug in Unity where components loaded from dlls sometimes won't show up in the add component menu. To solve this, move FMSv2Portable.dll out of the Assets/Plugins folder and then back in. This is a bug on Unity's side; there is nothing that can be done about it on the Fmdl Studio v2 side.**
-
-### Mesh Groups
-Each *element* represents one of the model's mesh groups. You can click on an element to expand it and show its settings.
-
-![](https://i.imgur.com/hNTEFyF.png)
-
-1. Set the mesh group's name.
-
-2. Set whether the mesh group should be visible by default or not.
-
-3. Repeat for each mesh group.
-
-**Important**: Every model's first mesh group should be named MESH_ROOT and be visible. This mesh group does not need to contain any meshes, but it should still exist!
-
-**Important 2**: If you want this model to be playable, there are special mesh groups you should categorize your meshes under.
-
-**MESH_head**: This mesh will disappear when in first-person and when using the int-scope; allowing you to be able to see properly.
-
-**MESH_body**: This mesh will disappear when using the int-scope; allowing you to be able to see properly.
-
-**MESH_arm**: This mesh will not disappear when in first-person; but it will disappear when using the int-scope.
-
-### Mesh Definitions
-Each *element* represents one of the model's meshes. You can click on an element to expand it and show its settings.
-
-![](https://i.imgur.com/UGm2OoD.png)
-
-1. Choose the mesh group that the mesh should be assigned to. See the *important 2* notice above for details on how meshes should be assigned.
-
-2. Choose the alpha setting.
-
-**No Alpha**: Textures applied to this mesh will not have their alpha channels read.
-
-**Glass, Glass2, Glass3**: Used for various types of glass meshes. Makes alpha parts of textures partially transparent.
-
-**Eyelash**: Textures applied to this mesh will have their alpha channels read. Used specifically for eyelash meshes.
-
-**Parasite**: Almost the same as *No Alpha*; but this seems to be used for meshes that use the parasite disappearing effect. It is used by Quiet and the Skulls.
-
-**Alpha**: Textures applied to this mesh will have their alpha channels read.
-
-3. Choose the Shadow setting.
-
-**Shadow**: This mesh will cast a shadow.
-
-**No Shadow**: This mesh will not cast a shadow.
-
-**Invisible Mesh Visible Shadow**: This mesh will not be visible; but it will cast a shadow.
-
-**Tinted Glass**: Used for tinted glass meshes. I.e. sunglasses.
-
-**Glass**: Used for glass meshes.
-
-**Shadow 2**: Appears to be the same as *Shadow*.
-
-**No Shadow 2**: Appears to be the same as *No Shadow*.
-
-4. Repeat for each mesh.
-
 ## Applying Bounding Boxes
 **Important**: If you didn't already create an object called *[Root]* in the 3D editor you made your model in, you **must** create it in Unity now. Also make sure all of the model's bones are contained by the *[Root]* object.
 
+Bounding boxes can either be generated for the model by Fmdl Studio v2, or copied from another model.
+
+
+### Generating Bounding Boxes
 1. Select the model in the hierarchy.
 
-2. Click the *FMDL Studio > Generate Bounding Boxes* menu option
+2. Click the *FMDL Studio > Generate Bounding Boxes* menu option.
 
 ![](https://i.imgur.com/ZzDZ6iH.png)
 
 3. Done! The model should now have bounding boxes.
 
-![](https://i.imgur.com/WKvObO8.png)
+![](https://i.imgur.com/7u4ynVc.png)
+
+
+### Copying Bounding Boxes
+1. Select the model you want to copy the bounding boxes from in the hierarchy.
+
+2. Click the *FMDL Studio > Bounding Box Tools > Copy Bounding Boxes* menu option.
+
+![](https://i.imgur.com/gMMY9EA.png)
+
+3. Select the model you want to copy the bounding boxes to in the hierarchy.
+
+4. Click the *FMDL Studio > Bounding Box Tools > Paste Bounding Boxes* menu option.
+
+![](https://i.imgur.com/KAR7UvH.png)
+
+5. Done! The bounding boxes will have been copied to the model.
+
+![](https://i.imgur.com/7u4ynVc.png)
+
+### Clearing Bounding Boxes
+There is also an option to clear bounding boxes if you run into any issues with them or need to remove them for any reason.
+
+1. Select the model in the hierarchy
+
+2. Click the *FMDL Studio > Bounding Box Tools > Clear Bounding Boxes* menu option.
+
+![](https://i.imgur.com/VudE5ou.png)
+
+3. Done! All bounding boxes will have been cleared from the model.
 
 ## Exporting the Model
 If you've completed all of the previous instructions correctly, you should now be able to export the model as an fmdl.
