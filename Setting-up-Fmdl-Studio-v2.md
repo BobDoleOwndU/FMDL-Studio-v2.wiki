@@ -80,7 +80,7 @@ Currently, Blender does not import the normals of COLLADA model files by default
 
 ![](https://i.imgur.com/hidWbTN.png)
 
-6. Done! When you want to import COLLADA files to Blender, do so by choosing the *File > Import > Collada w/ Normals (.dae) option*. This will import them with their original normals intact.
+6. Done! When you want to import COLLADA files to Blender, do so by choosing the *File > Import > Collada w/ Normals (.dae)* option. This will import them with their original normals intact.
 
 ![](https://i.imgur.com/fg6spaM.png)
 
