@@ -28,7 +28,7 @@ In the 3D editor you're using for the model, the top of the model should be poin
 3. Import all of the model's textures into Unity.
 
 ## Setting up Materials
-**Note: Materials and the FoxModel and FoxMesh components can be set up via the Fmdl Studio > Copy Mesh Settings menu option. See the Copy Mesh Settings Tool page for details.**
+**Note: Materials and the FoxModel and FoxMesh components can be set up via the Fmdl Studio > Copy Mesh Settings menu option. See the [Copy Mesh Settings Tool page](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Copy-Mesh-Settings-Tool) for details.**
 
 1. Follow the steps on the [using the material preset editor page](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Using-the-Material-Preset-Editor) for creating and applying material presets to a mesh.
 
