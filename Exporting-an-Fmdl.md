@@ -2,7 +2,7 @@ This page will run you through converting a model imported into Unity into an fm
 
 ## Before Beginning
 ### Skeleton Information
-If you want to import a rigged model, it **must** use the same bone structure as preexisting models. It is recommended to rig custom meshes to bones from an fmdl that's been converted to an FBX. If you decide you want to use a custom rig, the bones **must** at least match the ones from the [important bone list](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Important-Bone-List). All bones **must** be parented to an object called *[Root]*. In addition to this, if you plan on adding new bones, their name **must** come alphabetically later than their parent's name. It is highly recommended to follow the bone naming scheme that original fmdls follow.
+If you want to import a rigged model, it **must** use the same bone structure as preexisting models. It is recommended to rig custom meshes to bones from an fmdl that's been converted to a COLLADA. If you decide you want to use a custom rig, the bones **must** at least match the ones from the [important bone list](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Important-Bone-List). All bones **must** be parented to an object called *[Root]*. In addition to this, if you plan on adding new bones, their name **must** come alphabetically later than their parent's name. It is highly recommended to follow the bone naming scheme that original fmdls follow.
 
 At maximum, a mesh can be weighted to 32 different bones. This is a limitation caused by the fmdl's bone group formatting, and there is no way around it. If you need to weight the mesh to more than 32 bones, you'll have to break the mesh into individual, smaller meshes.
 
@@ -15,7 +15,7 @@ Textures must be located at the same path in Unity as they will appear in game. 
 
 **Note**: The path's capitalization matters! Because the Fox Engine hashes path names, */Assets/tpp/chara/qui/Pictures* is **not** the same as */assets/tpp/chara/qui/Pictures*! The *A* in *Assets* should be capitalized, as well as the *P* in *Pictures*!
 
-**Note 2**: Textures with hashed names should be moved somewhere inside the */Assets/tpp/* folder. In the image above, all of the model's hashed textures have been moved inside the */Assets/tpp/chara/qui/Scenes/* folder. This is due to Fmdl Studio v2 exporting models in the Ground Zeroes format, which writes path names as plain-text.
+**Note 2**: Custom textures should be moved somewhere inside the */Assets/tpp/* folder. (I.e. */Assets/tpp/custom/my_custom_texture.dds*.) The game may not load your custom textures if they are outside of it.
 
 ### Setting up Your Model
 In the 3D editor you're using for the model, the top of the model should be pointing towards the Y-axis. The model should be front-facing. You cannot change these values through scales. You must reset the Xforms of the model to actually change the values.
