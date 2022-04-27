@@ -68,7 +68,7 @@ Currently, Blender does not import the normals of COLLADA model files by default
 
 ![](https://i.imgur.com/RUALiv2.png)
 
-3. Click the *Add-on* tab on the left and then the *Install...* button on the top-right.
+3. Click the *Add-ons* tab on the left and then the *Install...* button on the top-right.
 
 ![](https://i.imgur.com/2i7Up36.png)
 
