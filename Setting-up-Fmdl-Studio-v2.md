@@ -20,25 +20,19 @@ From there, it is recommended to place all of the converted dds files in a singl
 **Note**: Some textures only keep the 2.ftexs and 3.ftexs files in the texture archives. To get the ftex and 1.ftexs files, you'll have to extract them from the model's pftxs archive with GzsTool.
 
 ## Running Fmdl Studio v2
-1. Download the [Unity Engine](https://unity3d.com/). Fmdl Studio v2 requires at least Unity 2017.3.
+1. Download the [Unity Engine](https://unity3d.com/). Fmdl Studio v2 requires at least Unity 2018.3.6.
 
 2. Download Fmdl Studio v2's [unitypackage](https://github.com/BobDoleOwndU/FMDL-Studio-v2/releases/latest).
 
 3. Create a new 3D project in Unity.
 
-**Note: If you are running Unity 2018.2 or later, you can skip steps 4 and 5.**
+4. When the project opens back up, go to and click *Assets > Import Package > Custom Package...*.
 
-4. In Unity, go to and click *Edit > Project Settings > Player* in the menu.
+5. In the Window that opens, navigate to and select the Fmdl-Studio-v2.unitypackage you downloaded earlier.
 
-5. On the right side-panel that opens, under *Configuration*, change the *Scripting Runtime Version* to *Experimental (.NET 4.6 Equivalent)*.
+6. Choose to import all of the assets.
 
-6. When the project opens back up, go to and click *Assets > Import Package > Custom Package...*.
-
-7. In the Window that opens, navigate to and select the Fmdl-Studio-v2.unitypackage you downloaded earlier.
-
-8. Choose to import all of the assets.
-
-9. Done!
+7. Done!
 
 ## Setting Up the Texture Folder
 1. Go through the steps in the *Before Starting* part of this page if you haven't already.
