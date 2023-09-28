@@ -53,7 +53,9 @@ From there, it is recommended to place all of the converted dds files in a singl
 
 5. Done!
 
-## (Blender Users Only) Install the io_import_collada_normals Plugin
+## Legacy: (Blender Users Only) Install the io_import_collada_normals Plugin
+**As of Blender 3.6, the vertex normals of COLLADA files are imported with Blender's default importer. So the plugin is no longer necessary.**
+
 Currently, Blender does not import the normals of COLLADA model files by default. This causes an issue with fmdls as they are usually divided into multiple meshes and auto-generated normals will look incorrect. We can avoid this issue using a plugin.
 
 1. Download the io_import_collada_normals plugin from [this page](https://raw.githubusercontent.com/BobDoleOwndU/io_import_collada_normals/main/io_import_collada_normals.py) by right-clicking anywhere on the page and then clicking *Save as...*.
