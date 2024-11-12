@@ -20,7 +20,7 @@ From there, it is recommended to place all of the converted dds files in a singl
 **Note**: Some textures only keep the 2.ftexs and 3.ftexs files in the texture archives. To get the ftex and 1.ftexs files, you'll have to extract them from the model's pftxs archive with GzsTool.
 
 ## Running Fmdl Studio v2
-1. Download the [Unity Engine](https://unity3d.com/). Fmdl Studio v2 requires at least Unity 2018.3.6.
+1. Download the [Unity Engine](https://unity3d.com/). Fmdl Studio v2 requires at least Unity 2018.3.6. Note: It is recommended to use 2018.3.6. Most later versions haven't been tested. Unity 6 has issues with textures and rendering.
 
 2. Download Fmdl Studio v2's [unitypackage](https://github.com/BobDoleOwndU/FMDL-Studio-v2/releases/latest).
 
