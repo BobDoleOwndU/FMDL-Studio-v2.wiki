@@ -168,7 +168,7 @@ There is also an option to clear bounding boxes if you run into any issues with 
 If you've completed all of the previous instructions correctly, you should now be able to export the model as an fmdl.
 
 ### Choosing an Fmdl Version
-Fmdl Studio v2 can export to both known fmdl version. There are a few differences between fmdl versions that should be taken into account before choosing which version to export to.
+Fmdl Studio v2 can export to both known fmdl versions. There are a few differences between fmdl versions that should be taken into account before choosing which version to export to.
 
 **2.03**:
 * Supported by all tested FOX Engine games.
